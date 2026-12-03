@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+target/
+bin/
+obj/
+.DS_Store
+*.log
+.env*
+!.env.example
+testing/reports/history.json

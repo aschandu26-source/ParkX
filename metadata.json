@@ -1,0 +1,6 @@
+{
+  "name": "PARKX",
+  "description": "Automotive infotainment parking navigation and garage guidance interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

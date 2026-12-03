@@ -1,0 +1,58 @@
+﻿{
+    "startedAt":  "2026-12-02T17:46:24.0728387+05:30",
+    "completedAt":  "2026-12-02T17:50:59.1375777+05:30",
+    "selectedSuite":  "All",
+    "totals":  {
+                   "tests":  45,
+                   "passed":  34,
+                   "failed":  11,
+                   "skipped":  0,
+                   "durationSeconds":  275.06
+               },
+    "suites":  [
+                   {
+                       "suite":  "Python",
+                       "status":  "Passed",
+                       "tests":  18,
+                       "passed":  18,
+                       "failed":  0,
+                       "skipped":  0,
+                       "durationSeconds":  2.6,
+                       "message":  "pytest exit code: 0.",
+                       "reportDirectory":  "C:\\Users\\allas\\Downloads\\parkx\\testing\\reports\\python"
+                   },
+                   {
+                       "suite":  "JUnit",
+                       "status":  "Passed",
+                       "tests":  12,
+                       "passed":  12,
+                       "failed":  0,
+                       "skipped":  0,
+                       "durationSeconds":  15.1,
+                       "message":  "Maven exit code: 0.",
+                       "reportDirectory":  "C:\\Users\\allas\\Downloads\\parkx\\testing\\reports\\junit"
+                   },
+                   {
+                       "suite":  "NUnit",
+                       "status":  "Failed",
+                       "tests":  11,
+                       "passed":  0,
+                       "failed":  11,
+                       "skipped":  0,
+                       "durationSeconds":  25.61,
+                       "message":  "dotnet test exit code: 1.",
+                       "reportDirectory":  "C:\\Users\\allas\\Downloads\\parkx\\testing\\reports\\nunit"
+                   },
+                   {
+                       "suite":  "Selenium",
+                       "status":  "Passed",
+                       "tests":  4,
+                       "passed":  4,
+                       "failed":  0,
+                       "skipped":  0,
+                       "durationSeconds":  230.17,
+                       "message":  "Maven exit code: 0.",
+                       "reportDirectory":  "C:\\Users\\allas\\Downloads\\parkx\\testing\\reports\\selenium"
+                   }
+               ]
+}

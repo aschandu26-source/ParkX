@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PARKX Test Run Summary</title>
+<style>
+body{font:15px/1.5 Segoe UI,Arial,sans-serif;max-width:1200px;margin:2rem auto;padding:0 1rem;background:#0b1020;color:#e5e7eb}
+h1{color:#93c5fd}table{width:100%;border-collapse:collapse;background:#111827}th,td{padding:.65rem;border:1px solid #374151;text-align:left}th{background:#1f2937}
+.totals{display:flex;gap:1rem;flex-wrap:wrap}.totals span{padding:.75rem 1rem;border:1px solid #374151;border-radius:.5rem;background:#111827}
+small{color:#9ca3af}
+</style>
+</head>
+<body>
+<h1>PARKX automated test results</h1>
+<p>Selected suite: All Â· Completed: 2026-12-02 17:50:59 +05:30</p>
+<div class="totals"><span>Tests: 45</span><span>Passed: 34</span><span>Failed: 11</span><span>Skipped: 0</span><span>Duration: 275.06s</span></div>
+<table><thead><tr><th>Suite</th><th>Status</th><th>Tests</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Seconds</th><th>Details</th></tr></thead><tbody>
+<tr><td>Python</td><td>Passed</td><td>18</td><td>18</td><td>0</td><td>0</td><td>2.6</td><td>pytest exit code: 0.</td></tr>
+<tr><td>JUnit</td><td>Passed</td><td>12</td><td>12</td><td>0</td><td>0</td><td>15.1</td><td>Maven exit code: 0.</td></tr>
+<tr><td>NUnit</td><td>Failed</td><td>11</td><td>0</td><td>11</td><td>0</td><td>25.61</td><td>dotnet test exit code: 1.</td></tr>
+<tr><td>Selenium</td><td>Passed</td><td>4</td><td>4</td><td>0</td><td>0</td><td>230.17</td><td>Maven exit code: 0.</td></tr>
+</tbody></table>
+<p><small>Blocked and Not executed suites are not counted as passed. Source data: summary.json and individual runner reports in this folder.</small></p>
+</body>
+</html>
